@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+*.tmp
+*.log
+
+# Local credentials and generated experiment data
+secrets/
+data/raw/
+data/processed/
+data/calibration/
+outputs/
